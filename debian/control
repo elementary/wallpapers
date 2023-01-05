@@ -4,6 +4,7 @@ Priority: optional
 Maintainer: elementary <builds@elementary.io>
 Vcs-Git: https://github.com/elementary/wallpapers.git
 Build-Depends: debhelper-compat (= 13),
+               librsvg2-bin,
                meson
 Standards-Version: 4.1.1
 
