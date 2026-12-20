@@ -1,7 +1,7 @@
 Source: elementary-wallpapers
 Section: x11
 Priority: optional
-Maintainer: elementary, Inc. <builds@elementary.io>
+Maintainer: elementary <builds@elementary.io>
 Vcs-Git: https://github.com/elementary/wallpapers.git
 Build-Depends: debhelper (>= 10.5.1),
                meson
